@@ -3,7 +3,7 @@
 
 package:
   name: r-suggests
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c25427600636b391b5c869c34cd542100f14f2f97169b8e76e19b1aa6ce4e217
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
